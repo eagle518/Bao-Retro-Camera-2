@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Bao Retro Camera",
+  "description": "A retro-styled instant camera web app with AI-generated captions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
